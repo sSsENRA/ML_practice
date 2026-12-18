@@ -1,0 +1,14 @@
+.venv/
+.venv-1/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.vscode/
+*.zip
+*.rar
+*.7z
+Thumbs.db
+Desktop.ini
